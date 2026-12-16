@@ -2,71 +2,199 @@
 <rss version="2.0" xmlns:itunes="http://www.itunes.com/dtds/podcast-1.0.dtd" xmlns:atom="http://www.w3.org/2005/Atom">
   <channel>
     <title>The Velocity White Papers: Audio Summary</title>
-    <link>https://thevelocitywhitepapers.com</link>
+    <link>https://thevelocitywhitepapers.com/en/</link>
     <atom:link href="https://dbeauchemin.github.io/velocity-podcast/feed.xml" rel="self" type="application/rss+xml"/>
     <language>en-ca</language>
-    <description>A five-episode audio summary of The Velocity White Papers (Government of Alberta, Ministry of Technology and Innovation, June 2026, MIT licensed). Unofficial summary generated with AI voices.</description>
+    <description>An unofficial audio summary of The Velocity White Papers, published by the Government of Alberta's Ministry of Technology and Innovation: 38 papers on modernizing a government's technology estate with AI. Season 1 covers Volume One, papers 1 to 22, in six episodes. Season 2 covers Volume Two, papers 23 to 38, in eight episodes. Two hosts in synthetic voices talk through the ideas, the mechanisms and the numbers.</description>
+    <lastBuildDate>Wed, 16 Dec 2026 16:24:17 +0000</lastBuildDate>
     <itunes:author>Velocity Papers Summary</itunes:author>
-    <itunes:summary>Unofficial five-episode audio summary of the 21 Velocity White Papers.</itunes:summary>
-    <itunes:image href="https://dbeauchemin.github.io/velocity-podcast/cover.jpg"/>
+    <itunes:summary>An unofficial audio summary of The Velocity White Papers, published by the Government of Alberta's Ministry of Technology and Innovation: 38 papers on modernizing a government's technology estate with AI. Season 1 covers Volume One, papers 1 to 22, in six episodes. Season 2 covers Volume Two, papers 23 to 38, in eight episodes. Two hosts in synthetic voices talk through the ideas, the mechanisms and the numbers.</itunes:summary>
+    <itunes:image href="https://dbeauchemin.github.io/velocity-podcast/cover-velocity-2026-12.jpg"/>
     <itunes:category text="Technology"/>
     <itunes:explicit>false</itunes:explicit>
     <itunes:type>serial</itunes:type>
     <itunes:block>Yes</itunes:block>
     <item>
-      <title>Episode 1: Defining the problem</title>
-      <description>Papers 1 to 5: the two-billion-dollar Ship of Theseus, the cyber imperative, Git Insights, Git Insights Ministry, and the four approaches to AI modernization.</description>
+      <title>S1 E1: Defining the problem</title>
+      <description><![CDATA[<p>The size of Alberta's modernization problem, why AI-driven remediation is now a security requirement, how Git Insights read the whole code estate, and the four approaches to modernizing it.</p><p>Papers 1 to 5: The Two-Billion-Dollar Ship of Theseus; The Cyber Imperative; Git Insights; Git Insights Ministry; The Four Approaches to AI Modernization.</p><p>Chapters:</p><ul><li>0:00 Welcome</li><li>1:08 Paper 1: The Two-Billion-Dollar Ship of Theseus</li><li>4:32 Paper 2: The Cyber Imperative</li><li>8:04 Paper 3: Git Insights</li><li>13:57 Paper 4: Git Insights Ministry</li><li>16:50 Paper 5: The Four Approaches to AI Modernization</li><li>20:49 Closing</li></ul><p>Unofficial summary of The Velocity White Papers by the Government of Alberta, Ministry of Technology and Innovation, in synthetic voices. Read the papers at <a href="https://thevelocitywhitepapers.com/en/">thevelocitywhitepapers.com</a>.</p>]]></description>
+      <itunes:summary>The size of Alberta's modernization problem, why AI-driven remediation is now a security requirement, how Git Insights read the whole code estate, and the four approaches to modernizing it.</itunes:summary>
+      <itunes:season>1</itunes:season>
       <itunes:episode>1</itunes:episode>
       <itunes:episodeType>full</itunes:episodeType>
-      <itunes:duration>00:16:34</itunes:duration>
+      <itunes:duration>00:21:22</itunes:duration>
       <itunes:explicit>false</itunes:explicit>
-      <enclosure url="https://dbeauchemin.github.io/velocity-podcast/velocity-ep1.mp3" length="12065402" type="audio/mpeg"/>
-      <guid isPermaLink="false">velocity-white-papers-ep1</guid>
-      <pubDate>Thu, 08 Oct 2026 12:01:00 +0000</pubDate>
+      <enclosure url="https://dbeauchemin.github.io/velocity-podcast/velocity-s1e1.mp3" length="16175412" type="audio/mpeg"/>
+      <guid isPermaLink="false">velocity-2026-12-s1e1</guid>
+      <pubDate>Wed, 16 Dec 2026 12:00:00 +0000</pubDate>
     </item>
     <item>
-      <title>Episode 2: The harness and the agent teams</title>
-      <description>Papers 6 and 7: the well-built harness, and the red, blue, green, and yellow agent teams.</description>
+      <title>S1 E2: The harness and the agent teams</title>
+      <description><![CDATA[<p>The harness of skills, templates and rules that keeps AI coding agents on track, and the four agent teams that attack, defend, review and check every application.</p><p>Papers 6 and 7: The Well-Built Harness; Red, Blue, Green, and Yellow Agents.</p><p>Chapters:</p><ul><li>0:00 Opening</li><li>0:28 Paper 6: The Well-Built Harness</li><li>7:09 Paper 7: Red, Blue, Green, and Yellow Agents</li><li>19:23 What a leader can apply</li></ul><p>Unofficial summary of The Velocity White Papers by the Government of Alberta, Ministry of Technology and Innovation, in synthetic voices. Read the papers at <a href="https://thevelocitywhitepapers.com/en/">thevelocitywhitepapers.com</a>.</p>]]></description>
+      <itunes:summary>The harness of skills, templates and rules that keeps AI coding agents on track, and the four agent teams that attack, defend, review and check every application.</itunes:summary>
+      <itunes:season>1</itunes:season>
       <itunes:episode>2</itunes:episode>
       <itunes:episodeType>full</itunes:episodeType>
-      <itunes:duration>00:17:08</itunes:duration>
+      <itunes:duration>00:20:12</itunes:duration>
       <itunes:explicit>false</itunes:explicit>
-      <enclosure url="https://dbeauchemin.github.io/velocity-podcast/velocity-ep2.mp3" length="12480760" type="audio/mpeg"/>
-      <guid isPermaLink="false">velocity-white-papers-ep2</guid>
-      <pubDate>Thu, 08 Oct 2026 12:02:00 +0000</pubDate>
+      <enclosure url="https://dbeauchemin.github.io/velocity-podcast/velocity-s1e2.mp3" length="15341372" type="audio/mpeg"/>
+      <guid isPermaLink="false">velocity-2026-12-s1e2</guid>
+      <pubDate>Wed, 16 Dec 2026 12:01:00 +0000</pubDate>
     </item>
     <item>
-      <title>Episode 3: The AI Factory and the agentic stack</title>
-      <description>Papers 8 to 12: Pronghorn, Nexus, the Velocity Game Engine, the five-months-to-four-days case study, and the agentic technology stack.</description>
+      <title>S1 E3: The AI Factory and the agentic stack</title>
+      <description><![CDATA[<p>How the AI Factory designs, orchestrates and measures delivery, a case study that went from five months to four days, and the technology stack underneath.</p><p>Papers 8 to 12: The AI Factory: Design and Ideation (Pronghorn); Orchestration and Observation (Nexus); Measuring Project Delivery (The Velocity Game Engine); From Five Months to Four Days; The Agentic Technology Stack.</p><p>Chapters:</p><ul><li>0:00 Opening</li><li>0:28 Paper 8: The AI Factory: Design and Ideation</li><li>4:51 Paper 9: The AI Factory: Orchestration and Observation</li><li>9:02 Paper 10: The AI Factory: Measuring Project Delivery</li><li>13:19 Paper 11: AI Factory Case Study: From Five Months to Four Days</li><li>17:11 Paper 12: The Agentic Technology Stack</li><li>21:51 Closing</li></ul><p>Unofficial summary of The Velocity White Papers by the Government of Alberta, Ministry of Technology and Innovation, in synthetic voices. Read the papers at <a href="https://thevelocitywhitepapers.com/en/">thevelocitywhitepapers.com</a>.</p>]]></description>
+      <itunes:summary>How the AI Factory designs, orchestrates and measures delivery, a case study that went from five months to four days, and the technology stack underneath.</itunes:summary>
+      <itunes:season>1</itunes:season>
       <itunes:episode>3</itunes:episode>
       <itunes:episodeType>full</itunes:episodeType>
-      <itunes:duration>00:18:14</itunes:duration>
+      <itunes:duration>00:22:30</itunes:duration>
       <itunes:explicit>false</itunes:explicit>
-      <enclosure url="https://dbeauchemin.github.io/velocity-podcast/velocity-ep3.mp3" length="13276350" type="audio/mpeg"/>
-      <guid isPermaLink="false">velocity-white-papers-ep3</guid>
-      <pubDate>Thu, 08 Oct 2026 12:03:00 +0000</pubDate>
+      <enclosure url="https://dbeauchemin.github.io/velocity-podcast/velocity-s1e3.mp3" length="16998047" type="audio/mpeg"/>
+      <guid isPermaLink="false">velocity-2026-12-s1e3</guid>
+      <pubDate>Wed, 16 Dec 2026 12:02:00 +0000</pubDate>
     </item>
     <item>
-      <title>Episode 4: People and change management</title>
-      <description>Papers 13 to 16: the AI Academy, builder culture, the compression problem, and measuring failure and success.</description>
+      <title>S1 E4: People and change</title>
+      <description><![CDATA[<p>The people side: the AI Academy, a builder culture inside government, why hierarchies lose information as AI speeds up, and how Alberta measures failure and success.</p><p>Papers 13 to 16: The AI Academy: Investing in People; Establishing a Builder Culture; The Compression Problem; Measuring Failure and Success.</p><p>Chapters:</p><ul><li>0:00 Opening</li><li>0:35 Paper 13: The AI Academy: Investing in People</li><li>5:37 Paper 14: Establishing a Builder Culture</li><li>10:08 Paper 15: The Compression Problem</li><li>17:38 Paper 16: Measuring Failure and Success</li><li>20:43 Closing</li></ul><p>Unofficial summary of The Velocity White Papers by the Government of Alberta, Ministry of Technology and Innovation, in synthetic voices. Read the papers at <a href="https://thevelocitywhitepapers.com/en/">thevelocitywhitepapers.com</a>.</p>]]></description>
+      <itunes:summary>The people side: the AI Academy, a builder culture inside government, why hierarchies lose information as AI speeds up, and how Alberta measures failure and success.</itunes:summary>
+      <itunes:season>1</itunes:season>
       <itunes:episode>4</itunes:episode>
       <itunes:episodeType>full</itunes:episodeType>
-      <itunes:duration>00:16:07</itunes:duration>
+      <itunes:duration>00:21:26</itunes:duration>
       <itunes:explicit>false</itunes:explicit>
-      <enclosure url="https://dbeauchemin.github.io/velocity-podcast/velocity-ep4.mp3" length="11753195" type="audio/mpeg"/>
-      <guid isPermaLink="false">velocity-white-papers-ep4</guid>
-      <pubDate>Thu, 08 Oct 2026 12:04:00 +0000</pubDate>
+      <enclosure url="https://dbeauchemin.github.io/velocity-podcast/velocity-s1e4.mp3" length="16228635" type="audio/mpeg"/>
+      <guid isPermaLink="false">velocity-2026-12-s1e4</guid>
+      <pubDate>Wed, 16 Dec 2026 12:03:00 +0000</pubDate>
     </item>
     <item>
-      <title>Episode 5: Technical appendix and the shape of data</title>
-      <description>Papers 17 to 21 and the appendices: anatomy of a template, the anti-drift harness, the canvas, Government 3.0, and the shape of data.</description>
+      <title>S1 E5: Templates, simulation and the shape of data</title>
+      <description><![CDATA[<p>The secure starter template, the harness that stops agents drifting, the canvas, a simulation of Government 3.0, and what AI can do with the shape of a government's data.</p><p>Papers 17 to 21: Technical: Anatomy of a Template; Technical: The Anti-Drift Harness; Technical: The Canvas; Simulation: Government 3.0; The Shape of Data.</p><p>Chapters:</p><ul><li>0:00 Opening</li><li>0:29 Paper 17: Anatomy of a Template</li><li>4:06 Paper 18: The Anti-Drift Harness</li><li>7:33 Paper 19: The Canvas</li><li>8:36 Paper 20: Simulation: Government 3.0</li><li>12:34 Paper 21: The Shape of Data</li><li>20:20 Closing</li></ul><p>Unofficial summary of The Velocity White Papers by the Government of Alberta, Ministry of Technology and Innovation, in synthetic voices. Read the papers at <a href="https://thevelocitywhitepapers.com/en/">thevelocitywhitepapers.com</a>.</p>]]></description>
+      <itunes:summary>The secure starter template, the harness that stops agents drifting, the canvas, a simulation of Government 3.0, and what AI can do with the shape of a government's data.</itunes:summary>
+      <itunes:season>1</itunes:season>
       <itunes:episode>5</itunes:episode>
       <itunes:episodeType>full</itunes:episodeType>
-      <itunes:duration>00:16:07</itunes:duration>
+      <itunes:duration>00:21:02</itunes:duration>
       <itunes:explicit>false</itunes:explicit>
-      <enclosure url="https://dbeauchemin.github.io/velocity-podcast/velocity-ep5.mp3" length="11750385" type="audio/mpeg"/>
-      <guid isPermaLink="false">velocity-white-papers-ep5</guid>
-      <pubDate>Thu, 08 Oct 2026 12:05:00 +0000</pubDate>
+      <enclosure url="https://dbeauchemin.github.io/velocity-podcast/velocity-s1e5.mp3" length="15939677" type="audio/mpeg"/>
+      <guid isPermaLink="false">velocity-2026-12-s1e5</guid>
+      <pubDate>Wed, 16 Dec 2026 12:04:00 +0000</pubDate>
+    </item>
+    <item>
+      <title>S1 E6: Taking the hill</title>
+      <description><![CDATA[<p>How Alberta plans to publish a capability map of its whole code estate so industry can bid with real evidence, and what it expects back from vendors.</p><p>Paper 22: Taking the Hill: Innovating on Procurement with AI Insights.</p><p>Chapters:</p><ul><li>0:00 Opening</li><li>0:54 Why procurement is the hill</li><li>3:08 The complexity hidden in the code</li><li>5:53 From Git Insights to an open map</li><li>8:05 What the release contains</li><li>10:06 How industry can bid</li><li>13:24 No slop, please</li><li>15:28 The plan and the payoff</li><li>16:56 Closing</li></ul><p>Unofficial summary of The Velocity White Papers by the Government of Alberta, Ministry of Technology and Innovation, in synthetic voices. Read the papers at <a href="https://thevelocitywhitepapers.com/en/">thevelocitywhitepapers.com</a>.</p>]]></description>
+      <itunes:summary>How Alberta plans to publish a capability map of its whole code estate so industry can bid with real evidence, and what it expects back from vendors.</itunes:summary>
+      <itunes:season>1</itunes:season>
+      <itunes:episode>6</itunes:episode>
+      <itunes:episodeType>full</itunes:episodeType>
+      <itunes:duration>00:18:23</itunes:duration>
+      <itunes:explicit>false</itunes:explicit>
+      <enclosure url="https://dbeauchemin.github.io/velocity-podcast/velocity-s1e6.mp3" length="14034816" type="audio/mpeg"/>
+      <guid isPermaLink="false">velocity-2026-12-s1e6</guid>
+      <pubDate>Wed, 16 Dec 2026 12:05:00 +0000</pubDate>
+    </item>
+    <item>
+      <title>S2 E1: The maximalist and the crew</title>
+      <description><![CDATA[<p>The small group of maximalists who produce most of the measured savings, and how one person can direct many agents that run through the day and night.</p><p>Papers 23 and 24: The Maximalist; Mass Agent Orchestration.</p><p>Chapters:</p><ul><li>0:00 Opening</li><li>0:58 Paper 23: The Maximalist</li><li>9:15 Paper 24: Mass Agent Orchestration</li><li>20:13 Closing</li></ul><p>Unofficial summary of The Velocity White Papers by the Government of Alberta, Ministry of Technology and Innovation, in synthetic voices. Read the papers at <a href="https://thevelocitywhitepapers.com/en/">thevelocitywhitepapers.com</a>.</p>]]></description>
+      <itunes:summary>The small group of maximalists who produce most of the measured savings, and how one person can direct many agents that run through the day and night.</itunes:summary>
+      <itunes:season>2</itunes:season>
+      <itunes:episode>1</itunes:episode>
+      <itunes:episodeType>full</itunes:episodeType>
+      <itunes:duration>00:21:06</itunes:duration>
+      <itunes:explicit>false</itunes:explicit>
+      <enclosure url="https://dbeauchemin.github.io/velocity-podcast/velocity-s2e1.mp3" length="15982380" type="audio/mpeg"/>
+      <guid isPermaLink="false">velocity-2026-12-s2e1</guid>
+      <pubDate>Wed, 16 Dec 2026 12:06:00 +0000</pubDate>
+    </item>
+    <item>
+      <title>S2 E2: Hill climbing and the fight against slop</title>
+      <description><![CDATA[<p>How Alberta measures AI's mistakes and refines its harnesses against a golden record, and the three prompts it teaches to keep unverified AI output out of what the organization knows.</p><p>Papers 25 and 26: Hill Climbing and RSI; Slop as the Enemy.</p><p>Chapters:</p><ul><li>0:00 Opening</li><li>0:31 Paper 25: Hill Climbing and RSI</li><li>11:33 Paper 26: Slop as the Enemy</li><li>19:45 Closing</li></ul><p>Unofficial summary of The Velocity White Papers by the Government of Alberta, Ministry of Technology and Innovation, in synthetic voices. Read the papers at <a href="https://thevelocitywhitepapers.com/en/">thevelocitywhitepapers.com</a>.</p>]]></description>
+      <itunes:summary>How Alberta measures AI's mistakes and refines its harnesses against a golden record, and the three prompts it teaches to keep unverified AI output out of what the organization knows.</itunes:summary>
+      <itunes:season>2</itunes:season>
+      <itunes:episode>2</itunes:episode>
+      <itunes:episodeType>full</itunes:episodeType>
+      <itunes:duration>00:20:33</itunes:duration>
+      <itunes:explicit>false</itunes:explicit>
+      <enclosure url="https://dbeauchemin.github.io/velocity-podcast/velocity-s2e2.mp3" length="15591810" type="audio/mpeg"/>
+      <guid isPermaLink="false">velocity-2026-12-s2e2</guid>
+      <pubDate>Wed, 16 Dec 2026 12:07:00 +0000</pubDate>
+    </item>
+    <item>
+      <title>S2 E3: Cyber 2.0 and the AI Garage</title>
+      <description><![CDATA[<p>The cyber winter that arrived in the fall of 2026 and how Alberta used AI to detect, patch and share, and the AI Garage, which is building the delivery system that takes each fix safely into production.</p><p>Papers 27 and 28: Cyber 2.0; AI Garage 2.0.</p><p>Chapters:</p><ul><li>0:00 Opening</li><li>0:32 Paper 27: Cyber 2.0</li><li>11:53 Paper 28: AI Garage 2.0</li><li>18:31 Closing</li></ul><p>Unofficial summary of The Velocity White Papers by the Government of Alberta, Ministry of Technology and Innovation, in synthetic voices. Read the papers at <a href="https://thevelocitywhitepapers.com/en/">thevelocitywhitepapers.com</a>.</p>]]></description>
+      <itunes:summary>The cyber winter that arrived in the fall of 2026 and how Alberta used AI to detect, patch and share, and the AI Garage, which is building the delivery system that takes each fix safely into production.</itunes:summary>
+      <itunes:season>2</itunes:season>
+      <itunes:episode>3</itunes:episode>
+      <itunes:episodeType>full</itunes:episodeType>
+      <itunes:duration>00:19:17</itunes:duration>
+      <itunes:explicit>false</itunes:explicit>
+      <enclosure url="https://dbeauchemin.github.io/velocity-podcast/velocity-s2e3.mp3" length="14676137" type="audio/mpeg"/>
+      <guid isPermaLink="false">velocity-2026-12-s2e3</guid>
+      <pubDate>Wed, 16 Dec 2026 12:08:00 +0000</pubDate>
+    </item>
+    <item>
+      <title>S2 E4: Compression and memory</title>
+      <description><![CDATA[<p>How a person catches up with agents that worked around the clock, and why memory is the defining problem for agents that drift.</p><p>Papers 29 and 30: Compression 2.0; It's All About Memory.</p><p>Chapters:</p><ul><li>0:00 Opening</li><li>0:25 Paper 29: Compression 2.0</li><li>8:57 Paper 30: It's All About Memory</li><li>18:25 Closing</li></ul><p>Unofficial summary of The Velocity White Papers by the Government of Alberta, Ministry of Technology and Innovation, in synthetic voices. Read the papers at <a href="https://thevelocitywhitepapers.com/en/">thevelocitywhitepapers.com</a>.</p>]]></description>
+      <itunes:summary>How a person catches up with agents that worked around the clock, and why memory is the defining problem for agents that drift.</itunes:summary>
+      <itunes:season>2</itunes:season>
+      <itunes:episode>4</itunes:episode>
+      <itunes:episodeType>full</itunes:episodeType>
+      <itunes:duration>00:19:17</itunes:duration>
+      <itunes:explicit>false</itunes:explicit>
+      <enclosure url="https://dbeauchemin.github.io/velocity-podcast/velocity-s2e4.mp3" length="14678654" type="audio/mpeg"/>
+      <guid isPermaLink="false">velocity-2026-12-s2e4</guid>
+      <pubDate>Wed, 16 Dec 2026 12:09:00 +0000</pubDate>
+    </item>
+    <item>
+      <title>S2 E5: Conway's game and simple machines</title>
+      <description><![CDATA[<p>Conway's Game of Life as a way to judge which multi-model architectures live, bloat or freeze, and the Agent Builder Console for small, repeatable workflows.</p><p>Papers 31 and 32: Conway's Game of Intelligence; ABC: Simple Machines of Intelligence.</p><p>Chapters:</p><ul><li>0:00 Opening</li><li>0:29 Paper 31: Conway's Game of Intelligence</li><li>9:37 Paper 32: ABC: Simple Machines of Intelligence</li><li>19:42 Closing</li></ul><p>Unofficial summary of The Velocity White Papers by the Government of Alberta, Ministry of Technology and Innovation, in synthetic voices. Read the papers at <a href="https://thevelocitywhitepapers.com/en/">thevelocitywhitepapers.com</a>.</p>]]></description>
+      <itunes:summary>Conway's Game of Life as a way to judge which multi-model architectures live, bloat or freeze, and the Agent Builder Console for small, repeatable workflows.</itunes:summary>
+      <itunes:season>2</itunes:season>
+      <itunes:episode>5</itunes:episode>
+      <itunes:episodeType>full</itunes:episodeType>
+      <itunes:duration>00:20:44</itunes:duration>
+      <itunes:explicit>false</itunes:explicit>
+      <enclosure url="https://dbeauchemin.github.io/velocity-podcast/velocity-s2e5.mp3" length="15726309" type="audio/mpeg"/>
+      <guid isPermaLink="false">velocity-2026-12-s2e5</guid>
+      <pubDate>Wed, 16 Dec 2026 12:10:00 +0000</pubDate>
+    </item>
+    <item>
+      <title>S2 E6: Factory 2.0</title>
+      <description><![CDATA[<p>Applications that maintain themselves, the prototype lab that comes before the factory, and what one feature costs with traditional teams and with AI agents.</p><p>Papers 33 to 35: Self-Healing Applications and the Future of Sustainment; The Lab Before the Factory; Costing AI Delivery.</p><p>Chapters:</p><ul><li>0:00 Opening</li><li>0:30 Paper 33: Self-Healing Applications and the Future of Sustainment</li><li>7:01 Paper 34: The Lab Before the Factory</li><li>14:08 Paper 35: Costing AI Delivery</li><li>22:19 Closing</li></ul><p>Unofficial summary of The Velocity White Papers by the Government of Alberta, Ministry of Technology and Innovation, in synthetic voices. Read the papers at <a href="https://thevelocitywhitepapers.com/en/">thevelocitywhitepapers.com</a>.</p>]]></description>
+      <itunes:summary>Applications that maintain themselves, the prototype lab that comes before the factory, and what one feature costs with traditional teams and with AI agents.</itunes:summary>
+      <itunes:season>2</itunes:season>
+      <itunes:episode>6</itunes:episode>
+      <itunes:episodeType>full</itunes:episodeType>
+      <itunes:duration>00:23:04</itunes:duration>
+      <itunes:explicit>false</itunes:explicit>
+      <enclosure url="https://dbeauchemin.github.io/velocity-podcast/velocity-s2e6.mp3" length="17400618" type="audio/mpeg"/>
+      <guid isPermaLink="false">velocity-2026-12-s2e6</guid>
+      <pubDate>Wed, 16 Dec 2026 12:11:00 +0000</pubDate>
+    </item>
+    <item>
+      <title>S2 E7: Rebuilding the Academy and storytelling</title>
+      <description><![CDATA[<p>Rebuilding the AI Academy as 72 modules with AI-generated instructors, and Motion Video AI for briefing people at the speed of agentic delivery.</p><p>Papers 36 and 37: Rebuilding the Academy; Storytelling in the AI Age.</p><p>Chapters:</p><ul><li>0:00 Opening</li><li>0:28 Paper 36: Rebuilding the Academy</li><li>10:48 Paper 37: Storytelling in the AI Age</li><li>21:10 Closing</li></ul><p>Unofficial summary of The Velocity White Papers by the Government of Alberta, Ministry of Technology and Innovation, in synthetic voices. Read the papers at <a href="https://thevelocitywhitepapers.com/en/">thevelocitywhitepapers.com</a>.</p>]]></description>
+      <itunes:summary>Rebuilding the AI Academy as 72 modules with AI-generated instructors, and Motion Video AI for briefing people at the speed of agentic delivery.</itunes:summary>
+      <itunes:season>2</itunes:season>
+      <itunes:episode>7</itunes:episode>
+      <itunes:episodeType>full</itunes:episodeType>
+      <itunes:duration>00:21:51</itunes:duration>
+      <itunes:explicit>false</itunes:explicit>
+      <enclosure url="https://dbeauchemin.github.io/velocity-podcast/velocity-s2e7.mp3" length="16531601" type="audio/mpeg"/>
+      <guid isPermaLink="false">velocity-2026-12-s2e7</guid>
+      <pubDate>Wed, 16 Dec 2026 12:12:00 +0000</pubDate>
+    </item>
+    <item>
+      <title>S2 E8: Atlas and the digital destiny</title>
+      <description><![CDATA[<p>Atlas, Alberta's open-source, consumption-based enterprise AI platform, the build versus buy decision behind it, and a close of the whole series.</p><p>Paper 38: Atlas and the Digital Destiny.</p><p>Chapters:</p><ul><li>0:00 Welcome</li><li>0:38 Build versus buy</li><li>2:58 The build decision</li><li>5:02 The Atlas agent</li><li>7:50 Consumption and models</li><li>9:12 Builder teams</li><li>11:30 The digital destiny</li><li>13:34 Launch and the invitation</li><li>15:01 What a leader can apply</li><li>15:35 Closing the series</li></ul><p>Unofficial summary of The Velocity White Papers by the Government of Alberta, Ministry of Technology and Innovation, in synthetic voices. Read the papers at <a href="https://thevelocitywhitepapers.com/en/">thevelocitywhitepapers.com</a>.</p>]]></description>
+      <itunes:summary>Atlas, Alberta's open-source, consumption-based enterprise AI platform, the build versus buy decision behind it, and a close of the whole series.</itunes:summary>
+      <itunes:season>2</itunes:season>
+      <itunes:episode>8</itunes:episode>
+      <itunes:episodeType>full</itunes:episodeType>
+      <itunes:duration>00:17:20</itunes:duration>
+      <itunes:explicit>false</itunes:explicit>
+      <enclosure url="https://dbeauchemin.github.io/velocity-podcast/velocity-s2e8.mp3" length="13277521" type="audio/mpeg"/>
+      <guid isPermaLink="false">velocity-2026-12-s2e8</guid>
+      <pubDate>Wed, 16 Dec 2026 12:13:00 +0000</pubDate>
     </item>
   </channel>
 </rss>
